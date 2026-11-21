@@ -1,0 +1,115 @@
+
+/* Configuración general, estil general per a totes les pàgines: */
+
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #34495e;
+    background-color: #edf2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Configuración per als títols: */
+
+h1, h2, h3 {
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    color: #29465b;
+    line-height: 1.4;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-top: 22px;
+    margin-bottom: 14px;
+}
+
+/* Configuración per als paràgraps i textos: */
+
+p {
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #34495e;
+}
+
+/* Configuración per als formularis: */
+
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: 15px;
+    padding: 11px 13px;
+    border: 1px solid #cbd5df;
+    border-radius: 7px;
+    background-color: #ffffff;
+    color: #34495e;
+    max-width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #527c9c;
+    box-shadow: 0 0 0 3px rgba(82, 124, 156, 0.15);
+}
+
+textarea {
+    line-height: 1.6;
+}
+
+/* Configuración per als botons: */
+
+button,
+input[type="submit"],
+input[type="button"] {
+    background-color: #34566f;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background-color: #233e53;
+}
+
+/* Configuración dels separadors: */
+
+hr {
+    border: none;
+    border-top: 1px solid #d5dee7;
+    margin: 25px 0;
+}
