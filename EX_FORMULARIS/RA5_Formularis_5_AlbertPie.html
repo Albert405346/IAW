@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulari 5</title>
+        <link rel="stylesheet" href="CSS/arxiuCSS.css">
+    </head>
+    <form action="RA5_Formularis_5_PROCESSAR_AlbertPie.php" method="POST">
+        <h2>Selecciona alguna de les següents aficions:</h2>
+        <label>
+
+<!--Creem un llista per a la selecció de diferents opcions-->
+
+            <input type="checkbox" name="Aficions[]" value="Art"> <!--Anotem el tipus d'element, a on es guardaràn i el valor que prendràn-->
+            Art <br><br>
+            <input type="checkbox" name="Aficions[]" value="Esports">
+            Esports <br><br>
+            <input type="checkbox" name="Aficions[]" value="Estudiar"> 
+            Estudiar <br><br>
+            <input type="checkbox" name="Aficions[]" value="Anar de càmping">
+            Anar de càmping <br><br>
+        </label>
+        <button type="submit">Enviar</button>
+    </form>
+</html>

@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulari 2</title>
+        <link rel="stylesheet" href="CSS/arxiuCSS.css">
+    </head>
+    <h2>Introdueix el teu nom i edat:</h2>
+    <form action="RA5_Formularis_2_PROCESSAR_AlbertPie.php" method="GET"> <!--Amb aquest formulari, fem servir el mètode GET-->
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <br><br> <!--Afegim '<br>' per a espaiar entre camp i camp-->
+        <label for="edat">Edat</label>  <!--Afegim un nou camptp-->
+        <input type="text" id="edat" name="edat" required>
+        <br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</html>

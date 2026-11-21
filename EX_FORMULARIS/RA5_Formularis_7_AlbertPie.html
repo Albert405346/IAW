@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulari 7</title>
+        <link rel="stylesheet" href="CSS/arxiuCSS.css">
+    </head>
+    <h2>Introdueix aquestes dades:</h2>
+    <form action="RA5_Formularis_7_PROCESSAR_AlbertPie.php" method="POST">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <br><br>
+        <label for="edat">Edat</label>
+        <input type="text" id="edat" name="edat" required>
+        <br><br>
+        <label for="mail">Mail</label>
+        <input type="text" id="mail" name="mail" required>
+        <br><br>
+        <fieldset> 
+            
+<!--Element per a mostrar diferents opcions. Els botons 'radio' formen un grup amb un única per a escollir-->
+
+            <legend>Quin és el teu sexe?</legend>
+            <label><input type="radio" name="sexe" value="Home">Home</label> 
+            <label><input type="radio" name="sexe" value="Dona">Dona</label>
+            <label><input type="radio" name="sexe" value="Altres">Altres</label>
+        </fieldset>
+        <br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</html>

@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulari 6</title>
+        <link rel="stylesheet" href="CSS/arxiuCSS.css">
+    </head>
+    <h2>Introdueix aquestes dades:</h2>
+    <form action="RA5_Formularis_6_PROCESSAR_AlbertPie.php" method="POST">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <br><br>
+        <label for="edat">Edat</label>
+        <input type="text" id="edat" name="edat" required>
+        <br><br>
+        <label for="mail">Mail</label>
+        <input type="text" id="mail" name="mail" required>
+        <br><br>
+        <select id="ciutat" name="ciutat" required> <!--Per a formar un menú desplegable, implementem l'etiqueta select-->
+            <option>Tria una ciutat</option>
+            <option value="Barcelona">Barcelona</option> <!--Cada 'option' serà un camp dins del menú-->
+
+<!--'value' és el nom que es mostrarà als resultats en enviar el formulari, el nom entre les dues etiquetes, el que es mostra al propi menú-->
+
+            <option value="Tarragona">Tarragona</option> 
+            <option value="Girona">Girona</option>
+            <option value="Lleida">Lleida</option>
+            <option value="Reus">Reus</option>
+            <option value="Olot">Olot</option>
+        </select>
+        <br><br>
+        <button type="submit">Enviar</button>
+    </select>
+    </form>
+</html>

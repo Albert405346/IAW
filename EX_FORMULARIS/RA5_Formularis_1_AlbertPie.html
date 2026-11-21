@@ -1,0 +1,20 @@
+
+<!--Estructura en comú a tots els formularis-->
+
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulari 1</title> <!--Títol per a la finestra-->
+        <link rel="stylesheet" href="CSS/arxiuCSS.css"> <!--Connexió amb l'arxiu CSS-->
+    </head>
+
+<!--Estructura dels formularis-->
+
+    <h2>Introdueix el teu nom:</h2>
+    <form action="RA5_Formularis_1_PROCESSAR_AlbertPie.php" method="POST"> <!--Connexió amb l'arxiu PHP i mètode d'ús-->
+        <label for="nom">Nom</label> <!--Camp del formulari-->
+        <input type="text" id="nom" name="nom" required> <!--Tipus de camp, 'required' indica que és obligatori-->
+        <button type="submit">Enviar</button> <!--Botó per a l'enviament-->
+    </form>
+</html>
